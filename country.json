@@ -1,0 +1,566 @@
+{
+  "name": "Kazakhstan",
+  "slug": "kazakhstan",
+  "iso2": "KZ",
+  "accent": "#00AFCA",
+  "capital": "Astana",
+  "officialName": "Republic of Kazakhstan",
+  "tagline": "Astana government desks for OSMS, eGov, and the Ministry of Education",
+  "population": "≈20 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Kazakh",
+    "Russian"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "OSMS questions written for the Ministry of Healthcare",
+    "The new Ministry of Artificial Intelligence and Digital Development named as its own desk",
+    "Region and district routing for Astana, Almaty, and Turkistan"
+  ],
+  "priorityServices": [
+    "healthcare",
+    "education",
+    "science-higher-education",
+    "labour-social-protection",
+    "internal-affairs",
+    "finance"
+  ],
+  "nationalFocus": "Putting OSMS health insurance, school files, and eGov identity on the Second Bektenov ministry that owns them.",
+  "geo": {
+    "levels": [
+      "Region",
+      "District",
+      "Rural okrug"
+    ],
+    "regions": [
+      {
+        "name": "Astana",
+        "districts": [
+          {
+            "name": "Yesil",
+            "areas": [
+              "Yesil",
+              "Nura-Yesil",
+              "Expo"
+            ]
+          },
+          {
+            "name": "Almaty district",
+            "areas": [
+              "Almaty",
+              "Baiqonyr edge",
+              "Saryarka"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Almaty",
+        "districts": [
+          {
+            "name": "Almaly",
+            "areas": [
+              "Almaly",
+              "Panfilov",
+              "Bostandyk"
+            ]
+          },
+          {
+            "name": "Medeu",
+            "areas": [
+              "Medeu",
+              "Kok-Tobe",
+              "Dostyk"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Karaganda",
+        "districts": [
+          {
+            "name": "Karaganda City",
+            "areas": [
+              "Maykuduk",
+              "Mikhaylovka",
+              "City Center"
+            ]
+          },
+          {
+            "name": "Temirtau",
+            "areas": [
+              "Temirtau",
+              "Aktau village",
+              "Old Town"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Turkistan",
+        "districts": [
+          {
+            "name": "Turkistan City",
+            "areas": [
+              "Old City",
+              "Ordabasy",
+              "Sauran"
+            ]
+          },
+          {
+            "name": "Kentau",
+            "areas": [
+              "Kentau",
+              "Karnak",
+              "Achisay"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "East Kazakhstan",
+        "districts": [
+          {
+            "name": "Oskemen",
+            "areas": [
+              "Oskemen Center",
+              "Ablaketka",
+              "Menovnoye"
+            ]
+          },
+          {
+            "name": "Ridder",
+            "areas": [
+              "Ridder",
+              "Leninogorsk",
+              "Ulba"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mangystau",
+        "districts": [
+          {
+            "name": "Aktau",
+            "areas": [
+              "Aktau",
+              "Microdistrict 3",
+              "Seafront"
+            ]
+          },
+          {
+            "name": "Zhanaozen",
+            "areas": [
+              "Zhanaozen",
+              "Kendirli",
+              "Tenge"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president appoints the prime minister with the consent of the legislature, and ministers form the Government in Astana.",
+  "executive": "President Kassym-Jomart Tokayev reappointed Oljas Bektenov as prime minister on 31 August 2026 after the legislative election and the new Kurultai. That cabinet is the Second Bektenov Government. Verified 2 December 2026.",
+  "repoDescription": "Kazakhstan citizen desk for the Second Bektenov Government, the Ministry of Healthcare OSMS scheme, and the Ministry of Artificial Intelligence and Digital Development.",
+  "sources": [
+    "https://www.gov.kz/",
+    "https://en.wikipedia.org/wiki/Second_Bektenov_Government"
+  ],
+  "ministries": [
+    {
+      "slug": "healthcare",
+      "name": "Ministry of Healthcare",
+      "icon": "Stethoscope",
+      "description": "The Ministry of Healthcare runs hospitals and the compulsory social medical insurance system known as OSMS.",
+      "services": [
+        {
+          "name": "OSMS insurance status",
+          "description": "Residents check whether compulsory social health insurance contributions are current Residents of Kazakhstan file this with Ministry of Healthcare."
+        },
+        {
+          "name": "Polyclinic attachment",
+          "description": "A person attaches to a polyclinic in the district of residence Residents of Kazakhstan file this with Ministry of Healthcare."
+        },
+        {
+          "name": "Sick-leave certificate",
+          "description": "A clinic issues the sick-leave certificate an employer asks for Residents of Kazakhstan file this with Ministry of Healthcare."
+        }
+      ],
+      "commonIssues": [
+        "In Kazakhstan, which counter accepts OSMS insurance status when the applicant lives outside the main city",
+        "A Polyclinic attachment file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Sick-leave certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the OSMS insurance status packet, matching the civil identity record.",
+        "Scan Polyclinic attachment supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "OSMS insurance status",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Residents check whether compulsory social health insurance contributions are current Residents of Kazakhstan file this with Ministry of Healthcare."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the OSMS insurance status form must match the identity document Kazakhstan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge OSMS insurance status at Ministry of Healthcare and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education runs schools and the kindergarten network, separate from the higher-education ministry.",
+      "services": [
+        {
+          "name": "School place assignment",
+          "description": "Parents follow the school-place assignment for a child in the district Residents of Kazakhstan file this with Ministry of Education."
+        },
+        {
+          "name": "Bilim voucher query",
+          "description": "A family asks how a preschool voucher is applied Residents of Kazakhstan file this with Ministry of Education."
+        },
+        {
+          "name": "Grade certificate",
+          "description": "A pupil requests a grade certificate from the school Residents of Kazakhstan file this with Ministry of Education."
+        }
+      ],
+      "commonIssues": [
+        "In Kazakhstan, which counter accepts School place assignment when the applicant lives outside the main city",
+        "A Bilim voucher query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Grade certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the School place assignment packet, matching the civil identity record.",
+        "Scan Bilim voucher query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "School place assignment",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents follow the school-place assignment for a child in the district Residents of Kazakhstan file this with Ministry of Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the School place assignment form must match the identity document Kazakhstan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge School place assignment at Ministry of Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "science-higher-education",
+      "name": "Ministry of Science and Higher Education",
+      "icon": "University",
+      "description": "Science and Higher Education admits students to universities and recognizes degrees.",
+      "services": [
+        {
+          "name": "UNT university admission",
+          "description": "Candidates sit the Unified National Testing channel into higher education Residents of Kazakhstan file this with Ministry of Science and Higher Education."
+        },
+        {
+          "name": "Grant award notice",
+          "description": "An applicant checks a state education grant notice Residents of Kazakhstan file this with Ministry of Science and Higher Education."
+        },
+        {
+          "name": "Diploma nostrification",
+          "description": "A holder of a foreign diploma asks for recognition Residents of Kazakhstan file this with Ministry of Science and Higher Education."
+        }
+      ],
+      "commonIssues": [
+        "In Kazakhstan, which counter accepts UNT university admission when the applicant lives outside the main city",
+        "A Grant award notice file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Diploma nostrification after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the UNT university admission packet, matching the civil identity record.",
+        "Scan Grant award notice supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "UNT university admission",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Candidates sit the Unified National Testing channel into higher education Residents of Kazakhstan file this with Ministry of Science and Higher Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the UNT university admission form must match the identity document Kazakhstan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge UNT university admission at Ministry of Science and Higher Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour-social-protection",
+      "name": "Ministry of Labour and Social Protection of the Population",
+      "icon": "HandHeart",
+      "description": "This ministry pays targeted social assistance and records employment and pension rights.",
+      "services": [
+        {
+          "name": "Targeted social assistance",
+          "description": "A low-income household applies for targeted social assistance Residents of Kazakhstan file this with Ministry of Labour and Social Protection of the Population."
+        },
+        {
+          "name": "Pension record extract",
+          "description": "A worker requests the pension contribution extract Residents of Kazakhstan file this with Ministry of Labour and Social Protection of the Population."
+        },
+        {
+          "name": "Employment-center registration",
+          "description": "A job seeker registers at the employment center Residents of Kazakhstan file this with Ministry of Labour and Social Protection of the Population."
+        }
+      ],
+      "commonIssues": [
+        "In Kazakhstan, which counter accepts Targeted social assistance when the applicant lives outside the main city",
+        "A Pension record extract file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Employment-center registration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Targeted social assistance packet, matching the civil identity record.",
+        "Scan Pension record extract supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Targeted social assistance",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A low-income household applies for targeted social assistance Residents of Kazakhstan file this with Ministry of Labour and Social Protection of the Population."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Targeted social assistance form must match the identity document Kazakhstan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Targeted social assistance at Ministry of Labour and Social Protection of the Population and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "internal-affairs",
+      "name": "Ministry of Internal Affairs",
+      "icon": "Shield",
+      "description": "Internal Affairs issues the identity card and keeps the address register used by other desks.",
+      "services": [
+        {
+          "name": "Identity card issue",
+          "description": "Residents apply for or replace the national identity card Residents of Kazakhstan file this with Ministry of Internal Affairs."
+        },
+        {
+          "name": "Address registration",
+          "description": "A household registers the place of residence Residents of Kazakhstan file this with Ministry of Internal Affairs."
+        },
+        {
+          "name": "Police certificate",
+          "description": "An applicant requests a police certificate for a job or a visa file Residents of Kazakhstan file this with Ministry of Internal Affairs."
+        }
+      ],
+      "commonIssues": [
+        "In Kazakhstan, which counter accepts Identity card issue when the applicant lives outside the main city",
+        "A Address registration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Police certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Identity card issue packet, matching the civil identity record.",
+        "Scan Address registration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Identity card issue",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Residents apply for or replace the national identity card Residents of Kazakhstan file this with Ministry of Internal Affairs."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Identity card issue form must match the identity document Kazakhstan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Identity card issue at Ministry of Internal Affairs and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance and the State Revenue Committee collect taxes and customs duties.",
+      "services": [
+        {
+          "name": "State revenue cabinet login",
+          "description": "A taxpayer opens the state revenue cabinet to see filings Residents of Kazakhstan file this with Ministry of Finance."
+        },
+        {
+          "name": "Individual income declaration",
+          "description": "A resident files the individual income declaration when required Residents of Kazakhstan file this with Ministry of Finance."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "An importer files a customs declaration Residents of Kazakhstan file this with Ministry of Finance."
+        }
+      ],
+      "commonIssues": [
+        "In Kazakhstan, which counter accepts State revenue cabinet login when the applicant lives outside the main city",
+        "A Individual income declaration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Customs declaration after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the State revenue cabinet login packet, matching the civil identity record.",
+        "Scan Individual income declaration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "State revenue cabinet login",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A taxpayer opens the state revenue cabinet to see filings Residents of Kazakhstan file this with Ministry of Finance."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the State revenue cabinet login form must match the identity document Kazakhstan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge State revenue cabinet login at Ministry of Finance and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ai-digital",
+      "name": "Ministry of Artificial Intelligence and Digital Development",
+      "icon": "Radio",
+      "description": "This ministry, created in the Second Bektenov Government, runs digital identity and the eGov window.",
+      "services": [
+        {
+          "name": "eGov digital signature",
+          "description": "Residents obtain the digital signature used on eGov Residents of Kazakhstan file this with Ministry of Artificial Intelligence and Digital Development."
+        },
+        {
+          "name": "Digital ID on eGov",
+          "description": "A user activates the digital identity that other ministries read Residents of Kazakhstan file this with Ministry of Artificial Intelligence and Digital Development."
+        },
+        {
+          "name": "eGov service failure report",
+          "description": "A resident reports a failed eGov transaction Residents of Kazakhstan file this with Ministry of Artificial Intelligence and Digital Development."
+        }
+      ],
+      "commonIssues": [
+        "In Kazakhstan, which counter accepts eGov digital signature when the applicant lives outside the main city",
+        "A Digital ID on eGov file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on eGov service failure report after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the eGov digital signature packet, matching the civil identity record.",
+        "Scan Digital ID on eGov supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "eGov digital signature",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Residents obtain the digital signature used on eGov Residents of Kazakhstan file this with Ministry of Artificial Intelligence and Digital Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the eGov digital signature form must match the identity document Kazakhstan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge eGov digital signature at Ministry of Artificial Intelligence and Digital Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "water-irrigation",
+      "name": "Ministry of Water Resources and Irrigation",
+      "icon": "Anchor",
+      "description": "Water Resources and Irrigation allocates irrigation water and oversees water facilities.",
+      "services": [
+        {
+          "name": "Irrigation water application",
+          "description": "A farm applies for an irrigation-water allocation Residents of Kazakhstan file this with Ministry of Water Resources and Irrigation."
+        },
+        {
+          "name": "Canal maintenance complaint",
+          "description": "Water users report a canal that is not delivering the allocation Residents of Kazakhstan file this with Ministry of Water Resources and Irrigation."
+        },
+        {
+          "name": "Water-user association file",
+          "description": "A group updates its water-user association file Residents of Kazakhstan file this with Ministry of Water Resources and Irrigation."
+        }
+      ],
+      "commonIssues": [
+        "In Kazakhstan, which counter accepts Irrigation water application when the applicant lives outside the main city",
+        "A Canal maintenance complaint file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Water-user association file after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Irrigation water application packet, matching the civil identity record.",
+        "Scan Canal maintenance complaint supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Irrigation water application",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farm applies for an irrigation-water allocation Residents of Kazakhstan file this with Ministry of Water Resources and Irrigation."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Irrigation water application form must match the identity document Kazakhstan already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Irrigation water application at Ministry of Water Resources and Irrigation and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
